@@ -73,3 +73,10 @@ image_4cbdc4.png
 [63] Commission nationale de l'informatique et des libertés (CNIL) & Bpifrance. (s. d.). Guide pratique de sensibilisation au RGPD pour les PME. CNIL. https://www.cnil.fr/fr/guide-pratique-de-sensibilisation-au-rgpd-pour-les-pme (consulté le 15 décembre 2026)  
 [64] Commission nationale de l'informatique et des libertés (CNIL). (s. d.). Comprendre le RGPD [fiches pratiques]. CNIL. https://www.cnil.fr/fr/comprendre-le-rgpd (consulté le 15 décembre 2026)  
 [65] Cornu, G. (Dir.), & Association Henri Capitant. (s. d.). Vocabulaire juridique. Presses Universitaires de France (PUF). https://www.puf.com/vocabulaire-juridique (consulté le 15 décembre 2026)  
+
+### Catégorisation - Analyse juridique
+[66] République française. (s. d.). Code pénal [notamment art. 225-1, art. 225-2 et art. 226-1]. Légifrance. https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719 (consulté le 15 décembre 2026)  
+[67] République française. (s. d.). Code de la sécurité intérieure [notamment livre VIII et dispositions relatives aux traitements/vidéoprotection]. Légifrance. https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000025503132 (consulté le 15 décembre 2026)  
+[68] Union européenne. (2012). Charte des droits fondamentaux de l'Union européenne [notamment art. 21]. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P/TXT (consulté le 15 décembre 2026)  
+[69] République française. (1958, 4 octobre). Constitution du 4 octobre 1958 [notamment art. 34]. Légifrance. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356 (consulté le 15 décembre 2026)  
+[70] Conseil de l'Europe. (1950, 4 novembre). Convention de sauvegarde des droits de l'homme et des libertés fondamentales [notamment art. 8]. EUR-Lex / Conseil de l'Europe. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:41950A1104(01 (consulté le 15 décembre 2026)  
