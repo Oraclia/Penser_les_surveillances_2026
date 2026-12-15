@@ -89,3 +89,27 @@ image_4cbdc4.png
 [74] Surveillance Studies Network. (2006). A report on the surveillance society (D. Murakami Wood, Dir.). Information Commissioner's Office (ICO). https://ico.org.uk/media/about-the-ico/documents/1042390/surveillance-society-full-report-2006.pdf (consulté le 15 décembre 2026)  
 [75] Heymann-Doat, A. (s. d.). 50 libertés et droits fondamentaux (3e éd.). Dalloz.   
 
+### Évaluation
+[76] Roy, B. (1985). Méthodologie multicritère d'aide à la décision. Economica.  
+[77] Saaty, T. L. (1980). The analytic hierarchy process: Planning, priority setting, resource allocation. McGraw-Hill.  
+[78] Keeney, R. L., & Raiffa, H. (1976). Decisions with multiple objectives: Preferences and value trade-offs. John Wiley & Sons.  
+[79] Knight, F. H. (1921). Risk, uncertainty, and profit. Houghton Mifflin Company. https://fraser.stlouisfed.org/title/risk-uncertainty-profit-401 (consulté le 15 décembre 2026)   
+[80] Stirling, A. (2010). Keep it complex. Nature, 468(7327), 1029–1031. https://doi.org/10.1038/4681029a (consulté le 15 décembre 2026)  
+[81] Funtowicz, S. O., & Ravetz, J. R. (1993). Science for the post-normal age. Futures, 25(7), 739–755. https://doi.org/10.1016/0016-3287(93)90022-L (consulté le 15 décembre 2026)  
+[82] Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. Biometrics, 33(1), 159–174. https://doi.org/10.2307/2529310 (consulté le 15 décembre 2026)  
+[83] Streiner, D. L., Norman, G. R., & Cairney, J. (2015). Health measurement scales: A practical guide to their development and use (5e éd.). Oxford University Press. https://doi.org/10.1093/med/9780199685219.001.0001 (consulté le 15 décembre 2026)  
+[84] Organisation de coopération et de développement économiques (OCDE) & Joint Research Centre (Commission européenne). (2008). Handbook on constructing composite indicators: Methodology and user guide. Éditions OCDE. https://doi.org/10.1787/9789264043466-en (consulté le 15 décembre 2026)  
+[85] Saltelli, A., Tarantola, S., Campolongo, F., & Ratto, M. (2004). Sensitivity analysis in practice: A guide to assessing scientific models. John Wiley & Sons.  
+[86] Cour européenne des droits de l'homme (CEDH). (2021, 25 mai). Affaire Big Brother Watch et autres c. Royaume-Uni [Grande Chambre], requêtes n° 58170/13, 62322/14 et 24960/15. HUDOC. https://hudoc.echr.coe.int/fre?i=001-210077 (consulté le 15 décembre 2026)   
+[87] Cour européenne des droits de l'homme (CEDH). (2021, 25 mai). Affaire Centrum för Rättvisa c. Suède [Grande Chambre], requête n° 35252/08. HUDOC. https://hudoc.echr.coe.int/fre?i=001-210078 (consulté le 15 décembre 2026)  
+[88] Cour de justice de l'Union européenne (CJUE). (2014, 8 avril). Arrêt de la Cour (grande chambre), Digital Rights Ireland Ltd contre Minister for Communications, Marine and Natural Resources e.a. et Kärntner Landesregierung e.a., affaires jointes C-293/12 et C-594/12, ECLI:EU:C:2014:238. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62012CJ0293 (consulté le 15 décembre 2026)  
+[89] Cour de justice de l'Union européenne (CJUE). (2016, 21 décembre). Arrêt de la Cour (grande chambre), Tele2 Sverige AB contre Post- och telestyrelsen et Secretary of State for the Home Department contre Tom Watson e.a., affaires jointes C-203/15 et C-698/15, ECLI:EU:C:2016:970. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62015CJ0203 (consulté le 15 décembre 2026)  
+[90] Cour de justice de l'Union européenne (CJUE). (2020, 6 octobre). Arrêt de la Cour (grande chambre), La Quadrature du Net e.a. contre Premier ministre e.a., affaires jointes C-511/18, C-512/18 et C-520/18, ECLI:EU:C:2020:791. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62018CJ0511 (consulté le 15 décembre 2026)  
+[91] Solove, D. J. (2006). A taxonomy of privacy. University of Pennsylvania Law Review, 154(3), 477–560. https://scholarship.law.upenn.edu/penn_law_review/vol154/iss3/1/ (consulté le 15 décembre 2026)  
+[92] Marx, G. T. (2016). Windows into the soul: Surveillance and society in an age of high technology. University of Chicago Press.  
+[93] Pasquale, F. (2015). The black box society: The secret algorithms that control money and information. Harvard University Press.  
+[94] Access Now. (s. d.). Access Now [organisation / travaux méthodologiques]. https://www.accessnow.org/ (consulté le 15 décembre 2026)  
+[95] Electronic Frontier Foundation (EFF). (s. d.). Who has your back? [rapport / méthodologie d'évaluation]. https://www.eff.org/who-has-your-back (consulté le 15 décembre 2026)  
+[96] AlgorithmWatch. (s. d.). Automating society [rapport / méthodologie d'évaluation]. https://automatingsociety.algorithmwatch.org/ (consulté le 15 décembre 2026)  
+[97] Dawes, R. M. (1979). The robust beauty of improper linear models in decision making. American Psychologist, 34(7), 571–582. https://doi.org/10.1037/0003-066X.34.7.571 (consulté le 15 décembre 2026)  
+[98] Linstone, H. A., & Turoff, M. (Eds.). (1975). The Delphi method: Techniques and applications. Addison-Wesley Publishing Company. (consulté le 15 décembre 2026)  
