@@ -80,3 +80,12 @@ image_4cbdc4.png
 [68] Union européenne. (2012). Charte des droits fondamentaux de l'Union européenne [notamment art. 21]. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012P/TXT (consulté le 15 décembre 2026)  
 [69] République française. (1958, 4 octobre). Constitution du 4 octobre 1958 [notamment art. 34]. Légifrance. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356 (consulté le 15 décembre 2026)  
 [70] Conseil de l'Europe. (1950, 4 novembre). Convention de sauvegarde des droits de l'homme et des libertés fondamentales [notamment art. 8]. EUR-Lex / Conseil de l'Europe. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:41950A1104(01 (consulté le 15 décembre 2026)  
+
+### Catégorisation - Analyse de risques et impacts sur les droits et libertés fondamentaux
+
+[71] Solove, D. J. (2008). Privacy: A concept in disarray [Chapitre 1]. Dans Understanding privacy (pp. 1–11). Harvard University Press. https://scholarship.law.gwu.edu/faculty_publications/922/ (consulté le 15 décembre 2026)  
+[72] Franzen, J. (2002). Imperial bedroom [Essai]. Dans How to be alone (pp. 39–57). Farrar, Straus and Giroux. https://kwarc.info/teaching/TDM/Franzen.pdf (consulté le 15 décembre 2026)  
+[73] Wright, D. (2013). Constructing a surveillance impact assessment. Computer Law & Security Review, 29(4), 355–372. https://doi.org/10.1016/j.clsr.2013.05.002 (consulté le 15 décembre 2026)  
+[74] Surveillance Studies Network. (2006). A report on the surveillance society (D. Murakami Wood, Dir.). Information Commissioner's Office (ICO). https://ico.org.uk/media/about-the-ico/documents/1042390/surveillance-society-full-report-2006.pdf (consulté le 15 décembre 2026)  
+[75] Heymann-Doat, A. (s. d.). 50 libertés et droits fondamentaux (3e éd.). Dalloz.   
+
