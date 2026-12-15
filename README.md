@@ -2,6 +2,8 @@
 Présentation au séminaire "penser les surveillances" du 16 décembre 2026 organisé par Fabien Granjon
 
 ## Bibliographie
+
+### Introduction
 [1] Larousse. (s. d.). Surveillance [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/surveillance/75897 (consulté le 15 décembre 2026).  
 [2] Larousse. (s. d.). Surveiller [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/surveiller/75899 (consulté le 15 décembre 2026).  
 [3] GIS Démocratie et Participation. (2022, novembre). Surveillance [notice]. Dictionnaire critique et interdisciplinaire de la participation (DicoPart). https://www.dicopart.fr/surveillance-2022  
@@ -32,3 +34,42 @@ image_4cbdc4.png
 [26] Commission nationale de l'informatique et des libertés (CNIL). (s. d.). Vidéoprotection, vidéosurveillance : c'est quoi la différence ? CNIL Direct. https://www.cnil.fr/fr/cnil-direct/question/videoprotection-videosurveillance-cest-quoi-la-difference (consulté le 15 décembre 2026)  
 [27] République française. (1978, 6 janvier). Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés. Légifrance. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460 (consulté le 15 décembre 2026)  
 [28] République française. (1995, 21 janvier). Loi n° 95-73 du 21 janvier 1995 d'orientation et de programmation relative à la sécurité. Légifrance. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000441676 (consulté le 15 décembre 2026)  
+
+### Catégorisation - Considérations techniques
+[29] Larousse. (s. d.). Collecte [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/collecte/17166 (consulté le 15 décembre 2026)  
+[30] Larousse. (s. d.). Collecter [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/collecter/17167 (consulté le 15 décembre 2026)  
+[31] Larousse. (s. d.). Cible [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/cible/15951 (consulté le 15 décembre 2026)   
+[32] Larousse. (s. d.). Durée [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/dur%C3%A9e/27045 (consulté le 15 décembre 2026)  
+[33] Larousse. (s. d.). Ponctuel [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/ponctuel/62532 (consulté le 15 décembre 2026)  
+[34] Larousse. (s. d.). Circonstanciel [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/circonstanciel/16140 (consulté le 15 décembre 2026)  
+[35] Larousse. (s. d.). Circonstance [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/circonstance/16137 (consulté le 15 décembre 2026)  
+[36] Larousse. (s. d.). Automatique [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/automatique/6749 (consulté le 15 décembre 2026)   
+[37] Cellule éthique du numérique en santé — Groupe de travail GT15. (s. d.). Jumeaux numériques en santé. Enjeux, définitions, problématiques éthiques [note de cadrage]. Agence du numérique en santé (esante.gouv.fr). https://esante.gouv.fr/sites/default/files/media_entity/documents/jumeaux-numeriques-en-sante.pdf (consulté le 15 décembre 2026)  
+[38] Commission nationale de l'informatique et des libertés (CNIL). (s. d.). Donnée biométrique [définition]. CNIL. https://www.cnil.fr/fr/definition/donnee-biometrique (consulté le 15 décembre 2026)  
+[39] Larousse. (s. d.). Nature [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/nature/53894 (consulté le 15 décembre 2026)  
+[40] Larousse. (s. d.). Stockage [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/stockage/74744 (consulté le 15 décembre 2026)  
+[41] IBM. (s. d.). Qu'est-ce que le stockage de données ? IBM Think. https://www.ibm.com/fr-fr/think/topics/data-storage (consulté le 15 décembre 2026)  
+[42] Université Grenoble Alpes. (s. d.). Définitions et concepts [page web]. Science Ouverte Université Grenoble Alpes. https://scienceouverte.univ-grenoble-alpes.fr/donnees/stocker/definitions-concepts/ (consulté le 15 décembre 2026)  
+[43] Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE). (s. d.). Qu'est-ce que le stockage numérique ? [page web]. La science ouverte à INRAE. https://science-ouverte.inrae.fr/fr/le-numerique-pour-la-science-et-les-donnees-scientifiques/gerer-des-donnees-et-des-codes/quest-ce-que-le-stockage-numerique (consulté le 15 décembre 2026)  
+[44] Larousse. (s. d.). Accès [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/acc%C3%A8s/420 (consulté le 15 décembre 2026)  
+[45] Larousse. (s. d.). Dépôt [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/d%C3%A9p%C3%B4t/23875 (consulté le 15 décembre 2026)  
+[46] Larousse. (s. d.). Transmission [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/transmission/79182 (consulté le 15 décembre 2026)  
+[47] Larousse. (s. d.). Tiers [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/tiers/78041 (consulté le 15 décembre 2026)  
+[48] Larousse. (s. d.). Interopérabilité [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/interop%C3%A9rabilit%C3%A9/43787 (consulté le 15 décembre 2026)  
+[49] Larousse. (s. d.). Analyse [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/analyse/3235 (consulté le 15 décembre 2026)  
+[50] Larousse. (s. d.). Traitement [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/traitement/78979 (consulté le 15 décembre 2026)  
+[51] Larousse. (s. d.). Traiter [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/traiter/78980 (consulté le 15 décembre 2026)  
+[52] Barkati, K. (s. d.). La polysémie du temps réel et du temps différé [article]. HAL Science Ouverte. https://hal.science/hal-03132796/document (consulté le 15 décembre 2026)  
+[53] Larousse. (s. d.). Lieu [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/lieu/47076 (consulté le 15 décembre 2026)  
+[54] Lexing Avocats. (2017, 12 janvier). Distinction entre géolocalisation en temps réel et différé [article]. Lexing Avocats. https://www.lexing.law/avocats/geolocalisation-temps-reel-differe/2017/01/12/ (consulté le 15 décembre 2026)  
+[55] Larousse. (s. d.). But [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/but/11768 (consulté le 15 décembre 2026)  
+[56] Larousse. (s. d.). Finalité [entrée de dictionnaire]. Dictionnaire de français Larousse. https://www.larousse.fr/dictionnaires/francais/finalit%C3%A9/33797 (consulté le 15 décembre 2026)  
+[57] Parlement européen & Conseil de l'Union européenne. (2016). Règlement (UE) 2016/679 du Parlement européen et du Conseil, du 27 avril 2016, relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données) [notamment art. 5(1)(b), art. 6(4) et considérant 39]. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02016R0679-20160504 (consulté le 15 décembre 2026)  
+[58] République française. (1978, 6 janvier). Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés [notamment art. 4, 2°]. Légifrance. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037822953 (consulté le 15 décembre 2026)  
+[59] Groupe de travail « Article 29 ». (2013, 2 avril). Avis 03/2013 sur la limitation des finalités (WP 203). Commission européenne / CNPD. https://cnpd.public.lu/dam-assets/fr/publications/groupe-art29/wp203_en.pdf (consulté le 15 décembre 2026)  
+[60] Commission nationale de l'informatique et des libertés (CNIL). (s. d.). Finalité d'un traitement [définition]. CNIL. https://www.cnil.fr/fr/definition/finalite-dun-traitement (consulté le 15 décembre 2026)  
+[61] Parlement européen & Conseil de l'Union européenne. (2016). Directive (UE) 2016/680 du Parlement européen et du Conseil, du 27 avril 2016, relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d'enquêtes et de poursuites en la matière ou d'exécution de sanctions pénales, et à la libre circulation de ces données [directive « Police-Justice »]. EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016L0680 (consulté le 15 décembre 2026)  
+[62] Parlement européen & Conseil de l'Union européenne. (2022). Règlement (UE) 2022/868 du Parlement européen et du Conseil, du 30 mai 2022, relatif à la gouvernance des données européennes et modifiant le règlement (UE) 2018/1724 (règlement sur la gouvernance des données / Data Governance Act). EUR-Lex. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32022R0868 (consulté le 15 décembre 2026)  
+[63] Commission nationale de l'informatique et des libertés (CNIL) & Bpifrance. (s. d.). Guide pratique de sensibilisation au RGPD pour les PME. CNIL. https://www.cnil.fr/fr/guide-pratique-de-sensibilisation-au-rgpd-pour-les-pme (consulté le 15 décembre 2026)  
+[64] Commission nationale de l'informatique et des libertés (CNIL). (s. d.). Comprendre le RGPD [fiches pratiques]. CNIL. https://www.cnil.fr/fr/comprendre-le-rgpd (consulté le 15 décembre 2026)  
+[65] Cornu, G. (Dir.), & Association Henri Capitant. (s. d.). Vocabulaire juridique. Presses Universitaires de France (PUF). https://www.puf.com/vocabulaire-juridique (consulté le 15 décembre 2026)  
