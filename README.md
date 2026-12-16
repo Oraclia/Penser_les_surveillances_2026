@@ -113,3 +113,13 @@ image_4cbdc4.png
 [96] AlgorithmWatch. (s. d.). Automating society [rapport / méthodologie d'évaluation]. https://automatingsociety.algorithmwatch.org/ (consulté le 15 décembre 2026)  
 [97] Dawes, R. M. (1979). The robust beauty of improper linear models in decision making. American Psychologist, 34(7), 571–582. https://doi.org/10.1037/0003-066X.34.7.571 (consulté le 15 décembre 2026)  
 [98] Linstone, H. A., & Turoff, M. (Eds.). (1975). The Delphi method: Techniques and applications. Addison-Wesley Publishing Company. (consulté le 15 décembre 2026)  
+
+
+### Textes rajoutés pour l'état de l'art
+[99] Clarke, R. (Information Technology and Dataveillance, 1988)  
+[100] De Hert, P., & Gutwirth, S. (Privacy, Data Protection and Law Enforcement: Opacity of the Individual and Transparency of Power, 2006)  
+[101] Lyon, D. (Surveillance Studies: An Overview, 2007)  
+[102] Nissenbaum, H. (Privacy in Context, 2009)  
+[103] Rouvroy, A., & Berns, T. (Gouvernementalité algorithmique et perspectives d'émancipation, 2013)  
+[104] Warren, S. D., & Brandeis, L. D. (The Right to Privacy, 1890)  
+[105] Zuboff, S. (The Age of Surveillance Capitalism, 2019)
